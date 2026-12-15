@@ -1,0 +1,12 @@
+{
+  "name": "poster-studio",
+  "displayName": "海报·视觉设计V1",
+  "version": "1.0.0",
+  "description": "海报与静态视觉设计快捷工作台：集成 Anthropic 官方 canvas-design（设计哲学→博物馆级 PNG/PDF 海报，内置 54 款设计字体）与 open-design poster-hero（1080×1920 竖版朋友圈营销海报），提供左侧快捷面板、一键发起与本地 Chrome 高清导出。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/canvas-design 为一场秋季人工智能设计峰会创作一张博物馆级主视觉海报（先写设计哲学，再输出高清 PNG 和 PDF）",
+    "/poster-hero 生成一张 1080×1920 竖版产品发布朋友圈营销海报，并用本地 Chrome 导出高清 PNG",
+    "打开「海报·视觉设计V1」面板查看双技能状态、内置字体库与本地海报成品"
+  ]
+}

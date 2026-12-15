@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+.upstream_skills/
+antigravity_plugin/mcp_app/dist/
+*.log
